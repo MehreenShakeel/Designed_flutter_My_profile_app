@@ -9,7 +9,7 @@ This Flutter-based application is a personal profile showcase designed to highli
 
 ## Features
 - **Home Screen**: Simple navigation to the profile page.
-- **Profile Screen**: Displays name, profession, bio, contact details (email, phone, location), and social media links (LinkedIn, GitHub, Twitter).
+- **Profile Screen**: Displays name, profession, bio, contact details (email, phone, location), and social media links.
 - **Custom UI**: Circular profile image with verification badge, collapsible gradient header, and card-based sections.
 - **Assets**: Custom fonts (Poppins) and images (profile_bg.png, social icons).
 
